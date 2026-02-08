@@ -1,0 +1,26 @@
+lzc-sdk-version: "0.1"
+name: Habit Tracker
+package: xyz.mxue.habittracker
+version: 0.0.1
+description: 没有“目标”的习惯追踪应用
+homepage: https://github.com/daya0576/beaverhabits
+author: Henry Zhu
+application:
+  subdomain: habittracker
+  background_task: false
+  multi_instance: false
+  gpu_accel: false
+  kvm_accel: false
+  usb_accel: false
+  routes:
+    - /=http://beaverhabits.xyz.mxue.habittracker.lzcapp:8080/
+services:
+  beaverhabits:
+    image: registry.lazycat.cloud/mxuexxmy/daya0576/beaverhabits:f710e4aecfcce7c1
+    environment:
+      - HABITS_STORAGE=USER_DISK
+      - TRUSTED_LOCAL_EMAIL=your@email.com
+      - INDEX_HABIT_DATE_COLUMNS=5
+      - ENABLE_IOS_STANDALONE=true
+    binds:
+      - /lzcapp/var/.user:/app/.user/

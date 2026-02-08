@@ -1,0 +1,136 @@
+{
+"data": {
+"habits": [
+{
+"id": "ed5768",
+"name": "Order pizz",
+"records": [
+{
+"day": "2025-03-25",
+"done": true
+},
+{
+"day": "2025-03-24",
+"done": true
+}
+]
+},
+{
+"id": "ab1696",
+"name": "Running",
+"records": [
+{
+"day": "2025-03-27",
+"done": true
+},
+{
+"day": "2025-03-18",
+"done": true
+},
+{
+"day": "2025-03-16",
+"done": true
+},
+{
+"day": "2025-03-14",
+"done": true
+},
+{
+"day": "2025-03-13",
+"done": true
+},
+{
+"day": "2025-03-12",
+"done": true
+}
+]
+},
+{
+"id": "5264ea",
+"name": "Table Tennis",
+"records": [
+{
+"day": "2025-03-25",
+"done": true
+},
+{
+"day": "2025-03-21",
+"done": true
+},
+{
+"day": "2025-03-14",
+"done": true
+},
+{
+"day": "2025-03-12",
+"done": true
+},
+{
+"day": "2025-03-29",
+"done": true
+},
+{
+"day": "2025-03-30",
+"done": true
+}
+]
+},
+{
+"id": "7687f1",
+"name": "Clean",
+"records": [
+{
+"day": "2025-03-28",
+"done": true
+},
+{
+"day": "2025-03-24",
+"done": true
+},
+{
+"day": "2025-03-19",
+"done": true
+},
+{
+"day": "2025-03-18",
+"done": true
+},
+{
+"day": "2025-03-16",
+"done": true
+},
+{
+"day": "2025-03-04",
+"done": true
+},
+{
+"day": "2025-03-03",
+"done": true
+}
+]
+},
+{
+"id": "eb7671",
+"name": "Call mom",
+"records": [
+{
+"day": "2025-03-17",
+"done": true
+},
+{
+"day": "2025-03-13",
+"done": true
+},
+{
+"day": "2025-03-11",
+"done": true
+},
+{
+"day": "2025-03-07",
+"done": true
+}
+]
+}
+]
+}
+}

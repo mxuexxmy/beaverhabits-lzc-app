@@ -1,0 +1,32 @@
+{
+  "name": "Habit Tracker",
+  "package": "xyz.mxue.habittracker",
+  "description": "没有“目标”的习惯追踪应用",
+  "homepage": "https://github.com/daya0576/beaverhabits",
+  "author": "Henry Zhu",
+  "app_features": [],
+  "subdomain": "habittracker",
+  "version": "0.0.1",
+  "iconPath": "lzc-app-icon.png",
+  "composePath": "docker-compose.yml",
+  "unsupported_platforms": [],
+  "lastRouteType": "from_compose",
+  "port_mappings": {
+    "beaverhabits_8080_8080": {
+      "use": true,
+      "type": "http",
+      "path": "/",
+      "targetPath": "/"
+    }
+  },
+  "image_daya0576_beaverhabits_latest": {
+    "originalImage": "daya0576/beaverhabits:latest",
+    "pushTarget": "lazycat",
+    "newImageName": "registry.lazycat.cloud/mxuexxmy/daya0576/beaverhabits:f710e4aecfcce7c1",
+    "timestamp": "2025-03-26T15:26:38.137Z"
+  },
+  "beaverhabits_volume_/app/.user/_action": "emptyDir",
+  "beaverhabits_volume_/app/.user/_location": "app_data",
+  "beaverhabits_volume_8080_8080_action": "emptyDir",
+  "beaverhabits_volume_8080_location": "app_data"
+}
